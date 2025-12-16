@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "author": "Milvelas",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-mega", "id": "mega1", "top": -40, "left": 50, "attrs": {} },
+    { "type": "wokwi-led", "id": "led1", "top": -150, "left": 400, "attrs": { "color": "red" } },
+    { "type": "wokwi-led", "id": "led2", "top": -100, "left": 400, "attrs": { "color": "orange" } },
+    { "type": "wokwi-led", "id": "led3", "top": -50, "left": 400, "attrs": { "color": "yellow" } },
+    { "type": "wokwi-led", "id": "led4", "top": 0, "left": 400, "attrs": { "color": "green" } },
+    { "type": "wokwi-led", "id": "led5", "top": 50, "left": 400, "attrs": { "color": "blue" } },
+    { "type": "wokwi-pushbutton", "id": "btn1", "top": 120, "left": 400, "attrs": {} }
+  ],
+  "connections": [
+    [ "mega1:8", "led1:A", "green" ],
+    [ "mega1:9", "led2:A", "green" ],
+    [ "mega1:10", "led3:A", "green" ],
+    [ "mega1:11", "led4:A", "green" ],
+    [ "mega1:12", "led5:A", "green" ],
+
+    [ "led1:C", "mega1:GND.1", "black" ],
+    [ "led2:C", "mega1:GND.1", "black" ],
+    [ "led3:C", "mega1:GND.1", "black" ],
+    [ "led4:C", "mega1:GND.1", "black" ],
+    [ "led5:C", "mega1:GND.1", "black" ],
+
+    [ "btn1:1.l", "mega1:2", "blue" ],
+    [ "btn1:2.l", "mega1:GND.2", "black" ]
+  ]
+}

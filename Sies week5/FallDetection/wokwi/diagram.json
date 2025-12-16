@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "author": "Uri Shaked",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-mpu6050", "id": "mpu1", "top": 260, "left": 100, "attrs": {} },
+    { "type": "wokwi-lcd1602", "id": "lcd1", "top": -40, "left": 280, "attrs": {} },
+    { "type": "wokwi-buzzer", "id": "buzz1", "top": 120, "left": 320, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": -120, "left": 300, "attrs": {} }
+  ],
+  "connections": [
+    [ "uno:3.3V", "mpu1:VCC", "red", [ "v20", "h0" ] ],
+    [ "uno:GND.2", "mpu1:GND", "black", [ "v20", "h0" ] ],
+    [ "uno:A5", "mpu1:SCL", "darkorange", [ "v20", "h0" ] ],
+    [ "uno:A4", "mpu1:SDA", "yellow", [ "v20", "h0" ] ],
+
+    [ "uno:GND.1", "lcd1:VSS", "black", [ "h0" ] ],   
+    [ "uno:5V", "lcd1:VDD", "red", [ "h0" ] ],       
+    [ "pot1:SIG", "lcd1:VO", "blue", [ "h0" ] ],    
+    [ "uno:12", "lcd1:RS", "green", [ "h0" ] ],     
+    [ "uno:GND.3", "lcd1:RW", "black", [ "h0" ] ],  
+    [ "uno:11", "lcd1:E", "green", [ "h0" ] ],     
+    [ "uno:10", "lcd1:D4", "green", [ "h0" ] ],    
+    [ "uno:9", "lcd1:D5", "green", [ "h0" ] ],     
+    [ "uno:8", "lcd1:D6", "green", [ "h0" ] ],     
+    [ "uno:7", "lcd1:D7", "green", [ "h0" ] ],     
+    [ "uno:5V", "lcd1:A", "red", [ "h0" ] ],      
+    [ "uno:GND.4", "lcd1:K", "black", [ "h0" ] ], 
+
+    [ "uno:8", "buzz1:1", "orange", [ "h0" ] ],
+    [ "uno:GND.5", "buzz1:2", "black", [ "h0" ] ],
+
+    [ "uno:5V", "pot1:VCC", "red", [ "h0" ] ],
+    [ "uno:GND.6", "pot1:GND", "black", [ "h0" ] ]
+  ]
+}

@@ -1,0 +1,167 @@
+[0.000000] (-) TimerEvent: {}
+[0.001672] (helloworld) JobQueued: {'identifier': 'helloworld', 'dependencies': OrderedDict()}
+[0.001793] (helloworld) JobStarted: {'identifier': 'helloworld'}
+[0.043589] (helloworld) JobProgress: {'identifier': 'helloworld', 'progress': 'cmake'}
+[0.046001] (helloworld) Command: {'cmd': ['/usr/bin/cmake', '/home/milvelas/es_ws/src/helloworld', '-DCMAKE_INSTALL_PREFIX=/home/milvelas/es_ws/src/install/helloworld'], 'cwd': '/home/milvelas/es_ws/src/build/helloworld', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'milvelas', 'SSH_CLIENT': '10.4.72.163 49352 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/milvelas/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/milvelas/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/bin/helpers/browser.sh', 'HOME': '/home/milvelas', 'OLDPWD': '/home/milvelas/es_ws', 'TERM_PROGRAM_VERSION': '1.105.1', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-f8a74f6a-1f59-4f60-85ea-a73a02f83501.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/milvelas/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/milvelas/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/node', 'SSL_CERT_FILE': '/usr/lib/ssl/cert.pem', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'milvelas', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '20', 'PATH': '/home/milvelas/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/milvelas/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand', 'XDG_RUNTIME_DIR': '/run/user/1000', 'SSL_CERT_DIR': '/usr/lib/ssl/certs', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-8b6884250f.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/milvelas/es_ws/src/build/helloworld', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '10.4.72.163 49352 172.29.4.222 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.099559] (-) TimerEvent: {}
+[0.199994] (-) TimerEvent: {}
+[0.301914] (-) TimerEvent: {}
+[0.402330] (-) TimerEvent: {}
+[0.502914] (-) TimerEvent: {}
+[0.603585] (-) TimerEvent: {}
+[0.704216] (-) TimerEvent: {}
+[0.804738] (-) TimerEvent: {}
+[0.905677] (-) TimerEvent: {}
+[1.006562] (-) TimerEvent: {}
+[1.107719] (-) TimerEvent: {}
+[1.208685] (-) TimerEvent: {}
+[1.309085] (-) TimerEvent: {}
+[1.410090] (-) TimerEvent: {}
+[1.511241] (-) TimerEvent: {}
+[1.613119] (-) TimerEvent: {}
+[1.713598] (-) TimerEvent: {}
+[1.814927] (-) TimerEvent: {}
+[1.915336] (-) TimerEvent: {}
+[2.016060] (-) TimerEvent: {}
+[2.118938] (-) TimerEvent: {}
+[2.219485] (-) TimerEvent: {}
+[2.319981] (-) TimerEvent: {}
+[2.420940] (-) TimerEvent: {}
+[2.522930] (-) TimerEvent: {}
+[2.539009] (helloworld) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[2.623927] (-) TimerEvent: {}
+[2.724298] (-) TimerEvent: {}
+[2.824659] (-) TimerEvent: {}
+[2.925866] (-) TimerEvent: {}
+[3.027015] (-) TimerEvent: {}
+[3.127530] (-) TimerEvent: {}
+[3.228466] (-) TimerEvent: {}
+[3.329396] (-) TimerEvent: {}
+[3.430530] (-) TimerEvent: {}
+[3.531561] (-) TimerEvent: {}
+[3.633084] (-) TimerEvent: {}
+[3.734018] (-) TimerEvent: {}
+[3.836213] (-) TimerEvent: {}
+[3.936629] (-) TimerEvent: {}
+[4.038102] (-) TimerEvent: {}
+[4.138540] (-) TimerEvent: {}
+[4.239468] (-) TimerEvent: {}
+[4.340938] (-) TimerEvent: {}
+[4.441340] (-) TimerEvent: {}
+[4.541684] (-) TimerEvent: {}
+[4.625252] (helloworld) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[4.641813] (-) TimerEvent: {}
+[4.709108] (helloworld) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[4.741936] (-) TimerEvent: {}
+[4.842706] (-) TimerEvent: {}
+[4.943682] (-) TimerEvent: {}
+[5.044582] (-) TimerEvent: {}
+[5.145167] (-) TimerEvent: {}
+[5.245914] (-) TimerEvent: {}
+[5.374874] (-) TimerEvent: {}
+[5.475354] (-) TimerEvent: {}
+[5.575993] (-) TimerEvent: {}
+[5.676665] (-) TimerEvent: {}
+[5.777693] (-) TimerEvent: {}
+[5.878648] (-) TimerEvent: {}
+[5.979497] (-) TimerEvent: {}
+[6.084022] (-) TimerEvent: {}
+[6.088194] (helloworld) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[6.125018] (helloworld) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[6.127877] (helloworld) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[6.132397] (helloworld) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[6.179849] (helloworld) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[6.184182] (-) TimerEvent: {}
+[6.284937] (-) TimerEvent: {}
+[6.386918] (-) TimerEvent: {}
+[6.456173] (helloworld) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[6.474512] (helloworld) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[6.475270] (helloworld) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[6.476212] (helloworld) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[6.482649] (helloworld) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[6.487047] (-) TimerEvent: {}
+[6.588266] (-) TimerEvent: {}
+[6.692240] (-) TimerEvent: {}
+[6.795923] (-) TimerEvent: {}
+[6.896720] (-) TimerEvent: {}
+[6.997911] (-) TimerEvent: {}
+[7.009914] (helloworld) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[7.100939] (-) TimerEvent: {}
+[7.201288] (-) TimerEvent: {}
+[7.301675] (-) TimerEvent: {}
+[7.405519] (-) TimerEvent: {}
+[7.472318] (helloworld) StdoutLine: {'line': b'-- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[7.505643] (-) TimerEvent: {}
+[7.604846] (helloworld) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[7.605733] (-) TimerEvent: {}
+[7.640289] (helloworld) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[7.701135] (helloworld) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[7.705870] (-) TimerEvent: {}
+[7.760895] (helloworld) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[7.806137] (-) TimerEvent: {}
+[7.906658] (-) TimerEvent: {}
+[8.008126] (-) TimerEvent: {}
+[8.034091] (helloworld) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[8.049138] (helloworld) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[8.111916] (-) TimerEvent: {}
+[8.212286] (-) TimerEvent: {}
+[8.313048] (-) TimerEvent: {}
+[8.414858] (helloworld) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[8.415135] (-) TimerEvent: {}
+[8.515642] (-) TimerEvent: {}
+[8.520958] (helloworld) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[8.616920] (-) TimerEvent: {}
+[8.645314] (helloworld) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[8.717046] (-) TimerEvent: {}
+[8.817973] (-) TimerEvent: {}
+[8.902984] (helloworld) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[8.919912] (-) TimerEvent: {}
+[9.020247] (-) TimerEvent: {}
+[9.120607] (-) TimerEvent: {}
+[9.128711] (helloworld) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[9.129047] (helloworld) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/milvelas/es_ws/src/helloworld/include>\n'}
+[9.129905] (helloworld) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[9.134172] (helloworld) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[9.138613] (helloworld) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[9.138861] (helloworld) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[9.140888] (helloworld) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[9.147578] (helloworld) StdoutLine: {'line': b'-- Configuring done (8.8s)\n'}
+[9.175702] (helloworld) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[9.181887] (helloworld) StdoutLine: {'line': b'-- Build files have been written to: /home/milvelas/es_ws/src/build/helloworld\n'}
+[9.204361] (helloworld) CommandEnded: {'returncode': 0}
+[9.206623] (helloworld) JobProgress: {'identifier': 'helloworld', 'progress': 'build'}
+[9.211251] (helloworld) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/milvelas/es_ws/src/build/helloworld', '--', '-j2', '-l2'], 'cwd': '/home/milvelas/es_ws/src/build/helloworld', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'milvelas', 'SSH_CLIENT': '10.4.72.163 49352 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/milvelas/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/milvelas/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/bin/helpers/browser.sh', 'HOME': '/home/milvelas', 'OLDPWD': '/home/milvelas/es_ws', 'TERM_PROGRAM_VERSION': '1.105.1', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-f8a74f6a-1f59-4f60-85ea-a73a02f83501.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/milvelas/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/milvelas/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/node', 'SSL_CERT_FILE': '/usr/lib/ssl/cert.pem', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'milvelas', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '20', 'PATH': '/home/milvelas/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/milvelas/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand', 'XDG_RUNTIME_DIR': '/run/user/1000', 'SSL_CERT_DIR': '/usr/lib/ssl/certs', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-8b6884250f.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/milvelas/es_ws/src/build/helloworld', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '10.4.72.163 49352 172.29.4.222 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[9.220881] (-) TimerEvent: {}
+[9.297013] (helloworld) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/demo_node.dir/src/demo_node.cpp.o\x1b[0m\n'}
+[9.321909] (-) TimerEvent: {}
+[9.422285] (-) TimerEvent: {}
+[9.474548] (helloworld) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable demo_node\x1b[0m\n'}
+[9.522487] (-) TimerEvent: {}
+[9.623392] (-) TimerEvent: {}
+[9.725115] (-) TimerEvent: {}
+[9.768699] (helloworld) StdoutLine: {'line': b'[100%] Built target demo_node\n'}
+[9.793744] (helloworld) CommandEnded: {'returncode': 0}
+[9.795247] (helloworld) JobProgress: {'identifier': 'helloworld', 'progress': 'install'}
+[9.810248] (helloworld) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/milvelas/es_ws/src/build/helloworld'], 'cwd': '/home/milvelas/es_ws/src/build/helloworld', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'milvelas', 'SSH_CLIENT': '10.4.72.163 49352 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/milvelas/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/milvelas/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/bin/helpers/browser.sh', 'HOME': '/home/milvelas', 'OLDPWD': '/home/milvelas/es_ws', 'TERM_PROGRAM_VERSION': '1.105.1', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-f8a74f6a-1f59-4f60-85ea-a73a02f83501.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/milvelas/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/milvelas/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/node', 'SSL_CERT_FILE': '/usr/lib/ssl/cert.pem', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'milvelas', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '20', 'PATH': '/home/milvelas/.vscode-server/cli/servers/Stable-7d842fb85a0275a4a8e4d7e040d2625abbf7f084/server/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/milvelas/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand', 'XDG_RUNTIME_DIR': '/run/user/1000', 'SSL_CERT_DIR': '/usr/lib/ssl/certs', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-8b6884250f.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/milvelas/es_ws/src/build/helloworld', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '10.4.72.163 49352 172.29.4.222 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[9.821644] (helloworld) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[9.822300] (helloworld) StdoutLine: {'line': b'-- Installing: /home/milvelas/es_ws/src/install/helloworld/lib/helloworld/demo_node\n'}
+[9.822582] (helloworld) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/milvelas/es_ws/src/install/helloworld/lib/helloworld/demo_node" to ""\n'}
+[9.823378] (helloworld) StdoutLine: {'line': b'-- Installing: /home/milvelas/es_ws/src/install/helloworld/share/ament_index/resource_index/package_run_dependencies/helloworld\n'}
+[9.823736] (helloworld) StdoutLine: {'line': b'-- Installing: /home/milvelas/es_ws/src/install/helloworld/share/ament_index/resource_index/parent_prefix_path/helloworld\n'}
+[9.826905] (-) TimerEvent: {}
+[9.828639] (helloworld) StdoutLine: {'line': b'-- Installing: /home/milvelas/es_ws/src/install/helloworld/share/helloworld/environment/ament_prefix_path.sh\n'}
+[9.828932] (helloworld) StdoutLine: {'line': b'-- Installing: /home/milvelas/es_ws/src/install/helloworld/share/helloworld/environment/ament_prefix_path.dsv\n'}
+[9.829098] (helloworld) StdoutLine: {'line': b'-- Installing: /home/milvelas/es_ws/src/install/helloworld/share/helloworld/environment/path.sh\n'}
+[9.829253] (helloworld) StdoutLine: {'line': b'-- Installing: /home/milvelas/es_ws/src/install/helloworld/share/helloworld/environment/path.dsv\n'}
+[9.829400] (helloworld) StdoutLine: {'line': b'-- Installing: /home/milvelas/es_ws/src/install/helloworld/share/helloworld/local_setup.bash\n'}
+[9.829660] (helloworld) StdoutLine: {'line': b'-- Installing: /home/milvelas/es_ws/src/install/helloworld/share/helloworld/local_setup.sh\n'}
+[9.830305] (helloworld) StdoutLine: {'line': b'-- Installing: /home/milvelas/es_ws/src/install/helloworld/share/helloworld/local_setup.zsh\n'}
+[9.831132] (helloworld) StdoutLine: {'line': b'-- Installing: /home/milvelas/es_ws/src/install/helloworld/share/helloworld/local_setup.dsv\n'}
+[9.831474] (helloworld) StdoutLine: {'line': b'-- Installing: /home/milvelas/es_ws/src/install/helloworld/share/helloworld/package.dsv\n'}
+[9.831671] (helloworld) StdoutLine: {'line': b'-- Installing: /home/milvelas/es_ws/src/install/helloworld/share/ament_index/resource_index/packages/helloworld\n'}
+[9.831880] (helloworld) StdoutLine: {'line': b'-- Installing: /home/milvelas/es_ws/src/install/helloworld/share/helloworld/cmake/helloworldConfig.cmake\n'}
+[9.832030] (helloworld) StdoutLine: {'line': b'-- Installing: /home/milvelas/es_ws/src/install/helloworld/share/helloworld/cmake/helloworldConfig-version.cmake\n'}
+[9.832177] (helloworld) StdoutLine: {'line': b'-- Installing: /home/milvelas/es_ws/src/install/helloworld/share/helloworld/package.xml\n'}
+[9.832392] (helloworld) CommandEnded: {'returncode': 0}
+[9.882372] (helloworld) JobEnded: {'identifier': 'helloworld', 'rc': 0}
+[9.883647] (-) EventReactorShutdown: {}
